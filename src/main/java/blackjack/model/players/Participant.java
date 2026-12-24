@@ -1,4 +1,7 @@
-package blackjack.model;
+package blackjack.model.players;
+
+import blackjack.model.cards.Card;
+import blackjack.model.cards.Hand;
 
 public abstract class Participant {
 

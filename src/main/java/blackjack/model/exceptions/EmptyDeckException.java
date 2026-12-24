@@ -1,4 +1,4 @@
-package blackjack.model;
+package blackjack.model.exceptions;
 
 public class EmptyDeckException extends Exception {
 

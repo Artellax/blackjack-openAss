@@ -1,4 +1,8 @@
-package blackjack.model;
+package blackjack.model.players;
+
+import blackjack.model.cards.Card;
+import blackjack.model.cards.Rank;
+import blackjack.model.cards.Suit;
 
 import org.junit.jupiter.api.Test;
 

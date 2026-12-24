@@ -1,4 +1,4 @@
-package blackjack.model;
+package blackjack.model.cards;
 
 import org.junit.jupiter.api.Test;
 

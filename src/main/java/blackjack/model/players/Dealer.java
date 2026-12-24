@@ -1,4 +1,4 @@
-package blackjack.model;
+package blackjack.model.players;
 
 public class Dealer extends Participant {
 

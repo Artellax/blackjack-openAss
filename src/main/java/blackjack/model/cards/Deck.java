@@ -1,4 +1,6 @@
-package blackjack.model;
+package blackjack.model.cards;
+
+import blackjack.model.exceptions.EmptyDeckException;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,4 +1,4 @@
-package blackjack.model;
+package blackjack.model.cards;
 
 public enum Rank {
     TWO(2, "2"),
