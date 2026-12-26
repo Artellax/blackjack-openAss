@@ -33,6 +33,39 @@ public class BlackjackApp extends Application {
 
     @Override
     public void start(Stage stage) {
+        Scene gameScene = new Scene(createGameScreen(), 700, 650);
+
+        // the start screen only shows a title and a button; the first round is dealt when it is clicked
+        Button startButton = new Button("Start");
+        startButton.setOnAction(event -> {
+            game.startRound();
+            refresh();
+            stage.setScene(gameScene);
+        });
+        Scene startScene = new Scene(createStartScreen(startButton), 700, 650);
+
+        stage.setTitle("Blackjack");
+        stage.setScene(startScene);
+        stage.show();
+    }
+
+    private VBox createStartScreen(Button startButton) {
+        Label title = new Label("Blackjack");
+        title.setStyle("-fx-text-fill: white; -fx-font-size: 48; -fx-font-weight: bold;");
+
+        Label rules = new Label("Get closer to 21 than the dealer, without going over.\n"
+                + "Hit takes another card. Stand ends your turn.");
+        rules.setStyle("-fx-text-fill: white; -fx-font-size: 16; -fx-text-alignment: center;");
+
+        startButton.setStyle("-fx-font-size: 20;");
+
+        VBox box = new VBox(25, title, rules, startButton);
+        box.setAlignment(Pos.CENTER);
+        box.setStyle("-fx-background-color: #1e6b3a;");
+        return box;
+    }
+
+    private VBox createGameScreen() {
         hitButton.setOnAction(event -> {
             game.hit();
             refresh();
@@ -66,12 +99,7 @@ public class BlackjackApp extends Application {
         }
         message.setStyle("-fx-text-fill: yellow; -fx-font-size: 22; -fx-font-weight: bold;");
 
-        game.startRound();
-        refresh();
-
-        stage.setTitle("Blackjack");
-        stage.setScene(new Scene(root, 700, 650));
-        stage.show();
+        return root;
     }
 
     // draws everything again from the current state of the game
