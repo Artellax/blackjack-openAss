@@ -1,6 +1,6 @@
 # Blackjack (JavaFX)
 
-A Blackjack game against the dealer, made for the PRC1 Q2 open assignment.
+A Blackjack game against the dealer, made for the PRC1 Q2 open assignment. (for the retake....)
 
 ## How to play
 - Click **Start**. You and the dealer get two cards each, and one dealer card stays hidden.
@@ -9,10 +9,9 @@ A Blackjack game against the dealer, made for the PRC1 Q2 open assignment.
 
 ## How to run
 1. Open the project in IntelliJ and wait until Maven has loaded it. The first time, Maven downloads
-   JavaFX and JUnit automatically, so an internet connection is needed.
+   JavaFX and JUnit automatically.
 2. Open the Maven panel and run Plugins, javafx, `javafx:run`.
 
-Run the tests with `mvn test`. Requires JDK 17 or newer.
 
 ## Structure
 - `blackjack.model`: the game logic (`cards`, `players`, `game`, `exceptions`), without JavaFX
