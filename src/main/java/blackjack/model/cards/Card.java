@@ -2,7 +2,7 @@ package blackjack.model.cards;
 
 import java.util.Objects;
 
-public class Card implements Comparable<Card> {
+public class Card {
 
     private final Suit suit;
     private final Rank rank;
@@ -25,15 +25,6 @@ public class Card implements Comparable<Card> {
 
     public int getValue() {
         return rank.getValue();
-    }
-
-    @Override
-    public int compareTo(Card other) {
-        int result = this.rank.compareTo(other.rank);
-        if (result != 0) {
-            return result;
-        }
-        return this.suit.compareTo(other.suit);
     }
 
     @Override
