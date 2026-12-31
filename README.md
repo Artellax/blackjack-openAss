@@ -10,7 +10,8 @@ A Blackjack game against the dealer, made for the PRC1 Q2 open assignment. (for 
 ## How to run
 1. Open the project in IntelliJ and wait until Maven has loaded it. The first time, Maven downloads
    JavaFX and JUnit automatically.
-2. Open the Maven panel and run Plugins, javafx, `javafx:run`.
+2. Open `Launcher.java` (in `blackjack.ui`) and click the green arrow next to `main`.
+   (Or run `javafx:run` from the Maven panel.)
 
 
 ## Structure
